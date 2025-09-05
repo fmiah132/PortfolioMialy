@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Mialy HERILALA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Accueil -->
+    <section id="accueil" class="hero">
+        <h1>Bonjour, je suis Mialy HERILALA</h1>
+        <p>Consultante en Marketing Digital, passionnée par le développement web et le design.</p>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="about-container">
+        <div class="about-text">
+            <h2>À propos de moi</h2>
+            <p>Je suis Mialy HERILALA, Consultante en marketing Digital, passionnée par le développement web et le design. Mon objectif est d'aider les start-ups à optmiser leurs présences en ligne grâce à des stratégies bien conçues et spécialisées. Créer des projets visuellement attractifs et fonctionnels, adaptés aux besoins des clients.</p>
+
+            <h3>Expériences</h3>
+            <ul>
+                <li>Audit complet dans le monde du marketing digital</li>
+                <li>Création de contenus visuels et vidéos</li>
+                <li>Formation et accompagnement</li>
+            </ul>
+            <a href="Mialy HERILALA_Consultante.pdf" download class="btn-cv">Télécharger mon CV</a>
+        </div>
+        <div class="about-image">
+            <img src="monphoto.jpg" alt="Photo de HERILALA">
+        </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences">
+        <h2>Mes compétences</h2>
+        <ul>
+            <li>Bases en HTML / CSS / JavaScript</li>
+            <li>Design graphique</li>
+            <li>Marketing digital</li>
+            <li>Gestion de projet</li>
+            <li>Rédaction et communication</li>
+        </ul>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div class="projet">
+            <img src="projet1.jpg" alt="Portfolio de créations visuelles">
+            <h3>Portfolio de créations visuelles</h3>
+            <p>Vous pouvez visiter les réseaux sociaux de Ankoay Film.</p>
+            <button class="btn-projet" data-modal="modal1">Voir plus</button>
+        </div>
+
+        <div class="projet">
+            <img src="projet2.jpg" alt="Mini-site interactif">
+            <h3>Mini-site interactif</h3>
+            <p>Voici mon premier site web.</p>
+            <button class="btn-projet" data-modal="modal2">Voir plus</button>
+        </div>
+
+        <div class="projet">
+            <img src="projet3.jpg" alt="Campagne marketing des start-ups locales">
+            <h3>Campagne marketing des start-ups locales</h3>
+            <p>Ankoay Film et Malagasy Signature.</p>
+            <button class="btn-projet" data-modal="modal3">Voir plus</button>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Portfolio de créations visuelles</h3>
+            <img src="Visuel_Ankoay_Fhorm_2024.jpg" alt="">
+            <p>Visuel promotionnel pour les hôtels. L'objectif est de booster leur visibilité en ligne. Augmenter leur taux de réservation.</p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Mini-site interactif</h3>
+            <img src="projet2.jpg" alt="">
+            <p>Connaissances de base des HTML, CSS et JavaScript. Je peux vous accompagner dans vos petits projets de création de site.</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Campagne marketing des start-ups locales</h3>
+            <img src="SEO.jpg" alt="">
+            <p>Nous faisons d'abord un appel de découverte.Vision,Objectifs(SMART),Plan,Action et Suivi.</p>
+        </div>
+    </div>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2>Mes hobbies et activités sportives</h2>
+        <ul>
+            <li>Musique</li>
+            <li>Voyages et exploration</li>
+            <li>Randonnées dans la nature</li>
+            <li>Lecture</li>
+            <li>Running</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <p class="contact-intro">Vous avez un projet en tête ? N'hésitez pas à me contacter.</p>
+        <form id="contactForm">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Mialy HERILALA. Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
