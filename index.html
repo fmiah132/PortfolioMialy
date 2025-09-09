@@ -16,6 +16,7 @@
             <li><a href="#competences">Compétences</a></li>
             <li><a href="#projets">Projets</a></li>
             <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#attestations et certificats">Attestations et Certificats</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -24,7 +25,7 @@
 <main>
     <!-- Accueil -->
     <section id="accueil" class="hero">
-        <h1>Bonjour, je suis Mialy HERILALA</h1>
+        <h1>Bienvenue sur mon Portfolio</h1>
         <p>Consultante en Marketing Digital, passionnée par le développement web et le design.</p>
     </section>
 
@@ -32,55 +33,78 @@
     <section id="apropos" class="about-container">
         <div class="about-text">
             <h2>À propos de moi</h2>
-            <p>Je suis Mialy HERILALA, Consultante en marketing Digital, passionnée par le développement web et le design. Mon objectif est d'aider les start-ups à optmiser leurs présences en ligne grâce à des stratégies bien conçues et spécialisées. Créer des projets visuellement attractifs et fonctionnels, adaptés aux besoins des clients.</p>
+            <p>Bonjour, je suis <strong>Mialy HERILALA</strong>.</p>
+            <p>Avec plus de 5 ans d'expérience en gestion administrative et RH, j'ai choisi de me reconvertir dans le marketing digital.</p> 
+            <p>Curieuse et motivée, j'ai aussi découvert le développement web grâce à la formation gratuite de l'OIF, DCLIC.</p>
+            <p>Cette aventure m'a permis de poser les premières pierres de mon rêve : créer mon propre site.</p>
+            <p>Ce portfolio est le fruit de cette belle aventure, réalisée avec l'accompagnement de l'équipe OIF, DCLIC. 
+            <p>Et je continue encore aujourd'hui à me former, à apprendre et à évoluer dans ce domaine qui me passionne.</p> 
 
             <h3>Expériences</h3>
             <ul>
-                <li>Audit complet dans le monde du marketing digital</li>
-                <li>Création de contenus visuels et vidéos</li>
-                <li>Formation et accompagnement</li>
+                <li>Stratégie & Audit</li>
+                <li>Gestion de la visibilité en ligne, optimisation et acquisition</li>
+                <li>Formation, coaching individuel et personnalisé</li>
             </ul>
+
+
             <a href="Mialy HERILALA_Consultante.pdf" download class="btn-cv">Télécharger mon CV</a>
         </div>
+
+
         <div class="about-image">
             <img src="monphoto.jpg" alt="Photo de HERILALA">
         </div>
     </section>
 
     <!-- Compétences -->
-    <section id="competences">
-        <h2>Mes compétences</h2>
-        <ul>
-            <li>Bases en HTML / CSS / JavaScript</li>
+    <section id="competences" class="container">
+      <h2>Compétences</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Hard Skills</h3>
+          <ul>
+            <li>Base en HTML / CSS / JavaScript</li>
             <li>Design graphique</li>
-            <li>Marketing digital</li>
+            <li>Marketing Digital & Référencement (SEO/SEA)</li>
             <li>Gestion de projet</li>
             <li>Rédaction et communication</li>
-        </ul>
-    </section>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Esprit d'équipe & collaboration</li>
+            <li>Capacité d'adaptation</li>
+            <li>Organisation et rigueur</li>
+            <li>Créativité & sens de l'innovation</li>
+            <li>Bonne communication</li>
+          </ul>
+       </div> 
+    </div>
+</section>
 
     <!-- Projets -->
-    <section id="projets">
+    <section id="projets" class="container">
         <h2>Mes projets</h2>
-
         <div class="projet">
-            <img src="projet1.jpg" alt="Portfolio de créations visuelles">
-            <h3>Portfolio de créations visuelles</h3>
-            <p>Vous pouvez visiter les réseaux sociaux de Ankoay Film.</p>
+            <img src="projet1.jpg" alt="Chief Marketing Officer" class="projet-img">
+            <h3>Chief Marketing Officer</h3>
+            <p>Visitez les réseaux sociaux et la chaîne youtube de Ankoay Film et le site web de Ankoay Technology.</p>
             <button class="btn-projet" data-modal="modal1">Voir plus</button>
         </div>
 
         <div class="projet">
-            <img src="projet2.jpg" alt="Mini-site interactif">
-            <h3>Mini-site interactif</h3>
-            <p>Voici mon premier site web.</p>
+            <img src="projet2.jpg" alt="F'MiaH Consulting" class="projet-img">
+            <h3>F'MiaH Consulting</h3>
+            <p>Cabinet de consultance en marketing digital.</p>
             <button class="btn-projet" data-modal="modal2">Voir plus</button>
         </div>
 
         <div class="projet">
-            <img src="projet3.jpg" alt="Campagne marketing des start-ups locales">
-            <h3>Campagne marketing des start-ups locales</h3>
-            <p>Ankoay Film et Malagasy Signature.</p>
+            <img src="projet3.jpg" alt="Accompagnement d'un start-up local" class="projet-img">
+            <h3>Accompagnement d'un start-up local</h3>
+            <p>Malagasy Signature.</p>
             <button class="btn-projet" data-modal="modal3">Voir plus</button>
         </div>
     </section>
@@ -89,64 +113,86 @@
     <div id="modal1" class="modal">
         <div class="modal-content">
             <span class="close">&times;</span>
-            <h3>Portfolio de créations visuelles</h3>
-            <img src="Visuel_Ankoay_Fhorm_2024.jpg" alt="">
-            <p>Visuel promotionnel pour les hôtels. L'objectif est de booster leur visibilité en ligne. Augmenter leur taux de réservation.</p>
+            <h3>Chief Marketing Officer</h3>
+            <img src="Visuel_Ankoay_Fhorm_2024.jpg" alt="" class="projet-img">
+            <p>Ankoay Film aide les hôtels à booster leur visibilité en ligne.</p> 
+            <p>Grâce à des reportages photos et vidéos professionnelles, vous attirez davantage de visiteurs.</p> 
+            <p>Notre stratégie digitale personnalisée vous permet d'augmenter vos réservations.</p> 
+            <p>Nous mettons en valeur l'authenticité et l'unicité de votre établissement.</p>
         </div>
     </div>
 
     <div id="modal2" class="modal">
         <div class="modal-content">
             <span class="close">&times;</span>
-            <h3>Mini-site interactif</h3>
-            <img src="projet2.jpg" alt="">
-            <p>Connaissances de base des HTML, CSS et JavaScript. Je peux vous accompagner dans vos petits projets de création de site.</p>
+            <h3>F'MiaH Consulting</h3>
+            <img src="Flyer.jpg" alt="" class="projet-img">
+            <p>Nos cibles ? Les start-ups et jeunes entreprises innovantes (moins de 5 ans d'existence) dans tous les domaines. 
+            <p>Nos objectifs ? Développement de la visibilité en ligne, génération de prospects qualifiés et accélération de la croissance des start-ups.</p>
         </div>
     </div>
 
     <div id="modal3" class="modal">
         <div class="modal-content">
             <span class="close">&times;</span>
-            <h3>Campagne marketing des start-ups locales</h3>
-            <img src="SEO.jpg" alt="">
-            <p>Nous faisons d'abord un appel de découverte.Vision,Objectifs(SMART),Plan,Action et Suivi.</p>
+            <h3>Accompagnement d'un start-up local</h3>
+            <img src="SEO.jpg" alt="" class="projet-img">
+            <p>J'ai eu le privilège d'accompagner une femme inspirante, animée par une passion profonde pour l'art malagasy.</p> 
+            <p>Sous le nom de Malagasy Signature, elle donne vie à des créations uniques qui racontent l'histoire et la beauté de notre culture.</p> 
+            <p>De ses mains naissent des accessoires raffinés pour les femmes - bijoux, sacs et pièces originales - façonnés à partir du raphia, matière noble et emblématique de Madagascar.</p>
+            <p>Mais son talent ne s'arrête pas là : elle propose aussi des objets de décoration intérieure en corne et des tableaux artistiques qui célèbrent l'âme et l'élégance de l'art malagasy.</p>
         </div>
     </div>
 
     <!-- Hobbies -->
     <section id="hobbies">
-        <h2>Mes hobbies et activités sportives</h2>
-        <ul>
-            <li>Musique</li>
-            <li>Voyages et exploration</li>
-            <li>Randonnées dans la nature</li>
-            <li>Lecture</li>
-            <li>Running</li>
-        </ul>
+     <h2>Mes Hobbies</h2>
+      <ul>
+      <li>🎵 Musique</li>
+      <li>✈️ Voyages</li>
+      <li>⛰️ Randonnée</li>
+      <li>📚 Lecture</li>
+      <li>🏃‍♀️ Sport</li>
+     </ul>
     </section>
+
+     <!-- Section Attestations -->
+      <section id="Attestations & Certificats" class="container">
+        <h2>Mes Attestations et Certificats</h2>
+        <div class="grid">
+          <div class="card">
+           <img src="Attestation_Mialy.jpg" alt="Attestation de formation en marketing numérique" class="attestation-img">
+           <h3>Attestation de formation en marketing numérique</h3>
+           <p>OIF-DCLIC en ligne session Mai 2025</p>
+          </div>
+          <div class="card">
+           <img src="Certificat_Mialy.jpg" alt="Certificat de pratique professionnelle" class="attestation-img">
+           <h3>Certificat de pratique professionnelle</h3>
+           <p>OIF-DCLIC en ligne session Juillet 2025</p>
+          </div>
+        </div>
+      </section>
 
     <!-- Contact -->
     <section id="contact">
-        <h2>Contactez-moi</h2>
-        <p class="contact-intro">Vous avez un projet en tête ? N'hésitez pas à me contacter.</p>
-        <form id="contactForm">
-            <label for="nom">Nom :</label>
-            <input type="text" id="nom" required>
+      <h2>Contactez-moi</h2>
+  
+      <p class="contact-intro"><strong>Vous avez en tête un projet ? Parlons-en !</strong></p>
+  
+      <form id="contactForm">
+        <input type="text" name="nom" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
 
-            <label for="email">Email :</label>
-            <input type="email" id="email" required>
+      <p id="formMessage"></p>
 
-            <label for="message">Message :</label>
-            <textarea id="message" required></textarea>
+      <footer>
+        <div class="footer-bar"></div>
+        <p class="copyright"><strong>© 2025 - Tous droits réservés</strong></p>
+      </footer>
 
-            <button type="submit">Envoyer</button>
-        </form>
-    </section>
-</main>
-
-<footer>
-    <p>&copy; 2025 Mialy HERILALA. Tous droits réservés.</p>
-</footer>
 
 <script src="script.js"></script>
 </body>
